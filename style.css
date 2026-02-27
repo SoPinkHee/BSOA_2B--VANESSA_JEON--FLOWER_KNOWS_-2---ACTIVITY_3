@@ -1,0 +1,148 @@
+body {
+    background: linear-gradient(to bottom, #FADADD, #E8F5E9);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    text-align: center;
+    padding: 15px;
+}
+
+.header img {
+    border-radius: 50%;
+    border: 2px solid #7FB77E;
+    width: 60px;
+}
+
+.header h1 {
+    color: #7FB77E;
+    margin: 5px;
+}
+
+.nav a {
+    color: #7FB77E;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #E8A0BF;
+    text-decoration: underline;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 2px 2px 8px #FADADD;
+}
+
+img.hero {
+    width: 250px;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px #FADADD;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #7FB77E;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #E8A0BF;
+    color: white;
+    box-shadow: 2px 2px 8px #FADADD;
+}
+
+.product {
+    display: inline-block;
+    width: 180px;
+    background-color: white;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px #FADADD;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.product:hover {
+    transform: scale(1.05);
+    box-shadow: 4px 4px 12px #E8A0BF;
+}
+
+.product img {
+    width: 140px;      
+    height: 140px;    
+    border-radius: 10px;
+    object-fit: cover;  
+}
+
+.product h3 {
+    color: #E8A0BF;
+    margin: 5px;
+}
+
+.price {
+    color: #7FB77E;
+    font-weight: bold;
+}
+
+.about-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px #FADADD;
+    margin-bottom: 20px;
+}
+.about-card h2 {
+    color: #E8A0BF;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px #FADADD;
+}
+
+.contact-card h2 {
+    color: #E8A0BF;
+    margin-bottom: 10px;
+}
+
+.contact-card input,
+.contact-card textarea {
+    width: 80%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #7FB77E;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    color: #7FB77E;
+    transition: color 0.3s;
+}
+
+footer:hover {
+    color: #E8A0BF;
+}
